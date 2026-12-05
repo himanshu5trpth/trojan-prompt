@@ -1,0 +1,20 @@
+{
+  "name": "trojan-prompt",
+  "interface": {
+    "displayName": "Trojan Prompt"
+  },
+  "plugins": [
+    {
+      "name": "trojan-prompt",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Security"
+    }
+  ]
+}

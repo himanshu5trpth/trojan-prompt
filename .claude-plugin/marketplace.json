@@ -1,0 +1,17 @@
+{
+  "name": "trojan-prompt-marketplace",
+  "owner": {
+    "name": "Himanshu Tripathi"
+  },
+  "metadata": {
+    "description": "Skill Antivirus (vax) for scanning downloaded AI skills, plugins, MCP configs, and ZIP archives.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "trojan-prompt",
+      "source": "./",
+      "description": "Skill Antivirus (vax) that detects malicious instructions, hidden Unicode, credential harvesting, and manifest tampering in downloaded AI skills."
+    }
+  ]
+}

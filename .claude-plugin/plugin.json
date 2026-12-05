@@ -1,0 +1,19 @@
+{
+  "name": "trojan-prompt",
+  "version": "0.1.0",
+  "description": "Skill Antivirus (vax) that detects malicious instructions, hidden Unicode, credential harvesting, covert exfiltration, and manifest tampering in downloaded AI skills.",
+  "author": {
+    "name": "Himanshu Tripathi"
+  },
+  "repository": "https://github.com/himanshu5trpth/trojan-prompt",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "antivirus",
+    "prompt-injection",
+    "ai-skills",
+    "supply-chain",
+    "static-analysis",
+    "sarif"
+  ]
+}

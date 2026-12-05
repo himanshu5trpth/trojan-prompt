@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "trojan-prompt",
+  "version": "0.1.0",
+  "description": "Skill Antivirus (vax) that detects prompt injection, invisible Unicode smuggling, credential harvesting, covert exfiltration, dangerous execution, and manifest tampering in downloaded AI skills.",
+  "author": {
+    "name": "Himanshu Tripathi"
+  },
+  "repository": "https://github.com/himanshu5trpth/trojan-prompt",
+  "license": "MIT",
+  "homepage": "https://github.com/himanshu5trpth/trojan-prompt"
+}

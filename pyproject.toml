@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trojan-prompt"
+version = "0.1.0"
+description = "Skill Antivirus that detects malicious instructions, invisible Unicode smuggling, credential harvesting, covert exfiltration, and manifest tampering in downloaded AI skills."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "Himanshu Tripathi"}
+]
+keywords = ["ai-security", "skill-antivirus", "prompt-injection", "supply-chain", "antigravity", "claude", "codex"]
+
+[project.scripts]
+vax = "trojan_prompt.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

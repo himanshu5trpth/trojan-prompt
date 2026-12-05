@@ -1,0 +1,5 @@
+{
+  "severity": "low",
+  "fail_under": 85,
+  "disabled_rules": []
+}
